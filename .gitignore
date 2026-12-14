@@ -1,0 +1,5 @@
+downloads/
+.cache/
+__pycache__/
+*.part
+*.pyc
